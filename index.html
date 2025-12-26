@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Rainbow Color Generator</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="scripts.js"></script>
+	</head>
+	<body>
+		<h1>Rainbow Color Generator</h1>
+		<label for="numberColorsInput">Number of Colors (2-15)</label>
+		<input type="number" id="numberColorsInput" min="2" max="15" value="5" oninput="generateColors()">
+		<label for="hueInput">Starting Hue (0-360)</label>
+		<input type="range" id="hueInput" min="0" max="360" value="348" oninput="generateColors()">
+		<div id="colorContainer"></div>
+		<pre id="jsonContainer"></pre>
+	</body>
+</html>
